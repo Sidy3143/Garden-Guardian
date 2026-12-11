@@ -13,4 +13,4 @@ def test_error_types():
     try :
         garden_operations(0):
     except ValueError as e:
-        print(f"Caught: {e}")
+        print(f"Caught ValueError: {e}")
