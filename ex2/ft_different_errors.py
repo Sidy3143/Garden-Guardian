@@ -1,4 +1,4 @@
-def garden_operations(operation_number):
+def garden_operations(operation_number: int) -> None:
     if operation_number == 0:
         int("abc")
     elif operation_number == 1:
@@ -9,7 +9,7 @@ def garden_operations(operation_number):
         "hello" + 42
 
 
-def test_error_types():
+def test_error_types() -> None:
     for i in range(5):
         print(f"Testing operation {i}...")
         try :

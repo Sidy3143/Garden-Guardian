@@ -3,18 +3,18 @@ class PlantError(Exception):
         super().__init__(message)
 
 
-def is_capitalised(word: str):
+def is_capitalised(word: str) -> bool:
     return word == word.capitalize()
 
 
-def water_plant(plant_name):
+def water_plant(plant_name: str) -> None:
     if is_capitalised(plant_name):
         print(f"Watering {plant_name}: [OK]")
     else:
         raise PlantError(f"Invalid plant name to water: '{plant_name}'")
 
 
-def test_watering_system(plants):
+def test_watering_system(plants: list[str]) -> None:
     print("Opening watering system")
     try:
         for plant in plants:
